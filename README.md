@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&duration=4000&pause=1000&color=3776AB&lines=🐍+import+priyanshu_paikra;print('Hello,+World!');while+True:+code()+☕" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&duration=4000&pause=1000&color=3776AB&lines=🐍+import+priyanshu_paikra;print[...]
 
 <br/>
 
@@ -27,7 +27,7 @@ class PriyanshuPaikra:
         self.role = "Python Developer | ML Engineer | DevOps Enthusiast"
         self.email = "priyanshu.paikra@gmail.com"
         self.zen = "Beautiful is better than ugly. Simple is better than complex."
-        
+
     def currently_vibing_with(self):
         return ["Generative AI", "ML Model Training", "Building cool stuff with Python"]
 
@@ -149,16 +149,34 @@ class PriyanshuPaikra:
 
 ---
 
+### 📐 Architecture & Product Thinking
+
+I design systems from **requirements to implementation**, balancing product intent, architectural trade-offs, and implementation detail.
+
+| Artifact | Purpose | What I define |
+| :--- | :--- | :--- |
+| **ARD** — Architecture Decision Record | Capture a significant technical decision | Context, options, decision, consequences, and alternatives |
+| **PRD** — Product Requirements Document | Define *what* to build and *why* | Problem, users, goals, scope, requirements, success metrics |
+| **HLD** — High-Level Design | Define the system-wide structure | Components, integrations, data flow, deployment, trust boundaries |
+| **LLD** — Low-Level Design | Define implementation-ready behavior | APIs, classes, schemas, state transitions, validation, and error handling |
+| **System Design** | Translate requirements into scalable solutions | Reliability, security, observability, performance, and maintainability |
+
+**Typical design flow:** `PRD → HLD → LLD → ARDs as decisions are made`
+
+> I document assumptions and trade-offs explicitly, and update designs as architecture, scale, or product requirements evolve.
+
+---
+
 ### 📊 GitHub Stats — *`print(stats)`*
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshupaikra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3776AB&icon_color=FFD43B&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshupaikra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3776AB&icon_color=FFD43B&text_color=FFFFFF" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshupaikra&theme=tokyonight&hide_border=true&background=0D1117&ring=3776AB&fire=FFD43B&currStreakLabel=3776AB" />
 
 <br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshupaikra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3776AB&text_color=C9D1D9" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshupaikra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3776AB&text_color=FFFFFF" />
 
 </div>
 
