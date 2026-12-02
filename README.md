@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&duration=4000&pause=1000&color=3776AB&lines=🐍+import+priyanshu_paikra;print[...]
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&duration=4000&pause=1000&color=3776AB&lines=%F0%9F%90%8D+import+priyanshu_paikra;print(%22Hello,+World!%22)" />
 
 <br/>
 
